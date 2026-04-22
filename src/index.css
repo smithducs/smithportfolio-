@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #F8F8F6;
+  color: #1a1a1a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode body override */
+html.dark body {
+  background-color: #0f0f0f;
+  color: #e8e8e6;
+}
+
+/* ── Light scrollbar ── */
+::-webkit-scrollbar        { width: 8px; }
+::-webkit-scrollbar-track  { background: #F8F8F6; }
+::-webkit-scrollbar-thumb  { background: #c9c9c4; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #a8a8a3; }
+
+/* ── Dark scrollbar ── */
+html.dark ::-webkit-scrollbar-track { background: #0f0f0f; }
+html.dark ::-webkit-scrollbar-thumb { background: #333331; border-radius: 4px; }
+html.dark ::-webkit-scrollbar-thumb:hover { background: #444442; }
+
+/* ── Selection ── */
+::selection {
+  background-color: rgba(201, 169, 98, 0.2);
+  color: #1a1a1a;
+}
+html.dark ::selection {
+  background-color: rgba(201, 169, 98, 0.25);
+  color: #e8e8e6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
